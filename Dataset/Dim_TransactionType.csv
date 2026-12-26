@@ -1,0 +1,5 @@
+TypeKey,TransactionType,TypeGroup,Description
+1,P2P,Person-to-Person,Money sent between individuals
+2,P2M,Business,Payment to a merchant
+3,Bill Payment,Utility & Recharge,Utility and bill payments
+4,Recharge,Utility & Recharge,Mobile / DTH recharges

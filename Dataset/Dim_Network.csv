@@ -1,0 +1,5 @@
+NetworkKey,Network,SpeedTier,SortOrder
+1,3G,Low,1
+2,4G,Medium,2
+3,5G,High,3
+4,WiFi,Broadband,4

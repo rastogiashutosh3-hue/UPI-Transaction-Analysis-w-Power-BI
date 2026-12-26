@@ -1,0 +1,11 @@
+CategoryKey,Category,CategoryGroup
+1,Grocery,Essentials
+2,Utilities,Essentials
+3,Healthcare,Essentials
+4,Fuel,Essentials
+5,Transport,Essentials
+6,Education,Essentials
+7,Food,Lifestyle
+8,Shopping,Lifestyle
+9,Entertainment,Lifestyle
+10,Other,Other

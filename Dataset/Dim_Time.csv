@@ -1,0 +1,25 @@
+HourKey,HourLabel,TimeBucket,TimeBucketSort,IsPeakHour
+0,12 AM,Late Night,1,0
+1,01 AM,Late Night,1,0
+2,02 AM,Late Night,1,0
+3,03 AM,Late Night,1,0
+4,04 AM,Late Night,1,0
+5,05 AM,Morning,2,0
+6,06 AM,Morning,2,0
+7,07 AM,Morning,2,0
+8,08 AM,Morning,2,0
+9,09 AM,Morning,2,0
+10,10 AM,Morning,2,0
+11,11 AM,Morning,2,0
+12,12 PM,Afternoon,3,0
+13,01 PM,Afternoon,3,0
+14,02 PM,Afternoon,3,0
+15,03 PM,Afternoon,3,0
+16,04 PM,Afternoon,3,0
+17,05 PM,Evening,4,1
+18,06 PM,Evening,4,1
+19,07 PM,Evening,4,1
+20,08 PM,Evening,4,1
+21,09 PM,Night,5,0
+22,10 PM,Night,5,0
+23,11 PM,Night,5,0

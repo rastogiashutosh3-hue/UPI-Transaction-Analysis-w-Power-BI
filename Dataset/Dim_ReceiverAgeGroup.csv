@@ -1,0 +1,6 @@
+ReceiverAgeGroupKey,ReceiverAgeGroup,ReceiverGeneration,ReceiverLifeStage,ReceiverSortOrder
+1,18-25,Gen Z,Young Adult,1
+2,26-35,Millennial,Early Career,2
+3,36-45,Millennial / Gen X,Mid Career,3
+4,46-55,Gen X,Senior Professional,4
+5,56+,Boomer / Gen X,Pre-retirement / Senior,5

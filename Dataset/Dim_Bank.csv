@@ -1,0 +1,9 @@
+BankKey,BankName,BankType
+1,Axis,Private
+2,HDFC,Private
+3,ICICI,Private
+4,IndusInd,Private
+5,Kotak,Private
+6,PNB,Public
+7,SBI,Public
+8,Yes Bank,Private
